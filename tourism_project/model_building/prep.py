@@ -1,8 +1,8 @@
 import pandas as pd
 from sklearn.model_selection import train_test_split
 
-df = pd.read_csv("tourism_project/data/tourism.csv", index_col=0)
-df.drop(columns=["CustomerID"], inplace=True)
+df = pd.read_csv("tourism_project/data/tourism.csv")
+df.drop(columns=["CustomerID", "Unnamed: 0"], inplace=True)
 
 df['Gender'] = df['Gender'].replace('Fe Male', 'Female')
 df['MaritalStatus'] = df['MaritalStatus'].replace('Unmarried', 'Single')
