@@ -25,8 +25,6 @@ numeric_features = Xtrain.select_dtypes(
     include=['int64', 'float64']).columns.tolist()
 categorical_features = Xtrain.select_dtypes(
     include=['object', 'category']).columns.tolist()
-print("numeric_features:", numeric_features)
-print("categorical_features:", categorical_features)
 
 # Set the class weight to handle class imbalance
 class_weight = ytrain.value_counts()[0] / ytrain.value_counts()[1]
